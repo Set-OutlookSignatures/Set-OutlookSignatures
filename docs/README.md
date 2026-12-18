@@ -16,12 +16,13 @@
       <ul>
         <li>Centralized signature management</li>
         <li>Classic Outlook for Windows</li>
+        <li>All direct mailboxes of primary and additional accounts, across all profiles</li>
         <li>Simulation mode for risk-free technical evaluation</li>
         <li>Exchange on-premises, hybrid, and all Microsoft 365 clouds</li>
       </ul>
     </td>
     <td valign="top" width="50%">
-      <strong>Benefactor Circle add-on ⭐</strong><br>
+      <strong>Benefactor Circle add-on ✨</strong><br>
       Commercial extension with the same data-sovereign architecture
       <p></p>
       <p>Best for organizations that need centrally governed signatures and out-of-office replies across every Outlook platform, with advanced capabilities for IT, Marketing, and Security.</p>
@@ -29,7 +30,7 @@
         <li>Classic and New Outlook on Windows, Mac, Web, iOS, and Android</li>
         <li>Time-controlled marketing campaigns with scheduled banners and content</li>
         <li>Centrally managed out-of-office replies</li>
-        <li>Support for shared mailboxes, delegates, BYOD, F-license scenarios, and more: <a href="https://set-outlooksignatures.com/features#features">Explore all features</a></li>
+        <li>Automapped and additional mailboxes, advanced delegation and BYOD scenarios, frontline users, and more: <a href="https://set-outlooksignatures.com/features#features">Explore all features</a></li>
         <li><a href="https://set-outlooksignatures.com/features#pricing">Lower total cost than competing products and even manual updates</a></li>
       </ul>
     </td>
